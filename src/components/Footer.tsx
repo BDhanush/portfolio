@@ -6,7 +6,7 @@ function Footer() {
         <Socials/>
         <p >
             Built by me using TypeScript, CSS, HTML and React<br></br>
-            &copy; 2024 Dhanush Bommavaram
+            &copy; 2027 Dhanush Bommavaram
         </p>
     </div>
   )
